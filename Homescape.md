@@ -45,7 +45,7 @@ In 1st we hear the voice of the character that we have chosen (for now, it is on
 In second we see the rec button flashing, which means that the recording will start as soon as the threshold (set with the small green needle) is crossed.
 After 1 second is silent, the recording stops by itself and you can listen to it by pressing play.
 
-The washing machine, automatic rhythmic palindromic cutter:
+La machine à laver > The washing machine, automatic rhythmic palindromic cutter:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MAL.png)
 
@@ -56,7 +56,7 @@ The rinse plus button changes the fragments to create new rhythms
 The Delayed start button multiplies the tempos by 3, 6, or 9 to make the ternary.
 The Start / Pause button to mute or unmute, like the bean.
 
-The cutlery tray, delay alternate with infinite feedback:
+Le plateau de couverts > The cutlery tray, delay alternate with infinite feedback:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/PLA.png)
 
@@ -69,7 +69,7 @@ The timer to set one_shot / alternate, effects, size of the loop etc ... (lots o
 The on / off button as usual.
 the white reset button to erase and start a new loop.
 
-The nasty palindromic rhythm automatic cutter microwave:
+Le micro-onde > The nasty palindromic rhythm automatic cutter microwave:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIC.png)
 
@@ -80,7 +80,7 @@ The nim button changes the attack of the fragments.
 the speed button with 5 LEDs multiplies the speed.
 And the on / off button.
 
-The canister, self-tuned melodic track-pad:
+Le bidon >  The canister, self-tuned melodic track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BID.png)
 
@@ -90,7 +90,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic chord.
 
-The oven rack, a granular time-stretcher with random time dispersion:
+La grille de four > The oven rack, a granular time-stretcher with random time dispersion:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/GRI.png)
 
@@ -100,7 +100,7 @@ The white reset button to erase its movement (and its sequences at the same time
 The on / off button as usual.
 And the programming button which allows you to change the type of stretch and effects
 
-The bathtub, self-tuned melodic bass track-pad:
+La baignoire > The bathtub, self-tuned melodic bass track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BAI.png)
 
@@ -110,7 +110,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune in to the preprogrammed bass note.
 
-The rule, self-tuned melodic soloist track-pad:
+La règle > The rule, self-tuned melodic soloist track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/REG.png)
 
@@ -120,7 +120,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic range.
 
-The vacuum cleaner, self-tuned melodic track-pad:
+L'aspirateur > The vacuum cleaner, self-tuned melodic track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ASP.png)
 
@@ -130,7 +130,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic chord
 
-Glasses, Track-pad of self-tuned melodic soloist:
+Les verres > Glasses, Track-pad of self-tuned melodic soloist:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/VER.png)
 
@@ -140,7 +140,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic range.
 
-The mixer, granular time-stretcher with random time dispersion:
+Le mixeur > The mixer, granular time-stretcher with random time dispersion:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIX.png)
 
