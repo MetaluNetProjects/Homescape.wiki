@@ -1,0 +1,2 @@
+At start, we arrive on the musical game page, it's a mixing console (with bean faders)
+to mute (cut), and unmute (open) the slices (sounds), just press the beans briefly and without moving, when you move and leave it pressed at the same time, it goes up and it lowers the volume fader of the sound.
