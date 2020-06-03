@@ -66,7 +66,7 @@ The on / off button as usual.
 And the precision button which allows you to tune in to the preprogrammed bass note.
 
 The rule, self-tuned melodic soloist track-pad:
-https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/REG.png
+![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/REG.png)
 When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a large metal ruler under your finger, and you will create by drawing a melody, up / down = pitch of the note, and right / left = speed of the notes.
 The movements are recorded and can turn in a loop if you start, allowing you to easily create small melodies.
 The white reset button to erase its movement (and its melody at the same time).
