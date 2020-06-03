@@ -49,7 +49,7 @@ In 1st we hear the voice of the character that we have chosen (for now, it is on
 In second we see the rec button flashing, which means that the recording will start as soon as the threshold (set with the small green needle) is crossed.
 After 1 second is silent, the recording stops by itself and you can listen to it by pressing play.
 
-## Instruments:
+# Instruments:
 
 ### La machine à laver > The washing machine, automatic rhythmic palindromic cutter:
 
