@@ -190,9 +190,9 @@ when we have loaded a song, we choose its share, and we press play to start the 
 
 If we press on the question mark, we can see if other androids or computers are connected
 
-By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and notes of the scale, you must press the BASS, CHORD, or RANGE buttons simultaneously, and on the virtual keyboard.
-
 ## Edit scores and bpm:
+
+By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and notes of the scale, you must press the BASS, CHORD, or RANGE buttons simultaneously, and on the virtual keyboard.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Edit.png)
 
