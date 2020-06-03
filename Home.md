@@ -1,0 +1,1 @@
+We took advantage of the confinement to write Homescape, an Android + Mac + Linux application (not Windows) with the help of my friend Ant1, the idea is to record the sounds of the house to make electro (or contemporary music, it depends on your culture).
