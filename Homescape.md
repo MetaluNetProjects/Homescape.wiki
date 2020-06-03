@@ -156,7 +156,7 @@ The white reset button to erase its movement (and its sequences at the same time
 The on / off button as usual.
 And the programming button which allows you to change the type of stretch and effects.
 
-## Parameters:
+# Parameters:
 
 From the game page (logo note), you can access the configuration page (gear logo), on which you can:
 
