@@ -1,6 +1,6 @@
 # Intro :
 
-We took advantage of the confinement to write Homescape, an Android + Mac + Linux application (not Windows) with the help of my friend Ant1, the idea is to record the sounds of the house to make electro (or contemporary music, it depends on your culture).
+We took advantage of the confinement to write Homescape, an Android + Mac + Linux application (not Windows), the idea is to record the sounds of the house to make electro (or contemporary music, it depends on your culture).
 
 I (Al1) work for ["le lieu multiple"](https://lieumultiple.org/) (the multiple place), at ["l'espace mendes france"](https://emf.fr/) in Poitiers, and Ant1 (devellopeur artist at [MetaluNet](http://metalu.net/)) have developed this special confinement app, to make music with sounds found in his house, it makes music electro-acoustic proximity ...
 
