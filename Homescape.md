@@ -30,9 +30,13 @@ to mute (cut), and unmute (open) the slices (sounds), just press the beans brief
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Page-Jeu.png)
 
+## Play:
+
 To play an instrument, you have to press the small logos on the bottom bar, there are 10.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BarreInstruments.png)
+
+## Rec:
 
 On each instrument, there is an interface to record the sound which provides the sound material to the instrument:
 
@@ -56,7 +60,7 @@ The rinse plus button changes the fragments to create new rhythms
 The Delayed start button multiplies the tempos by 3, 6, or 9 to make the ternary.
 The Start / Pause button to mute or unmute, like the bean.
 
-Le plateau de couverts > The cutlery tray, delay alternate with infinite feedback:
+### Le plateau de couverts > The cutlery tray, delay alternate with infinite feedback:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/PLA.png)
 
@@ -69,7 +73,7 @@ The timer to set one_shot / alternate, effects, size of the loop etc ... (lots o
 The on / off button as usual.
 the white reset button to erase and start a new loop.
 
-Le micro-onde > The nasty palindromic rhythm automatic cutter microwave:
+### Le micro-onde > The nasty palindromic rhythm automatic cutter microwave:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIC.png)
 
@@ -80,7 +84,7 @@ The nim button changes the attack of the fragments.
 the speed button with 5 LEDs multiplies the speed.
 And the on / off button.
 
-Le bidon >  The canister, self-tuned melodic track-pad:
+### Le bidon >  The canister, self-tuned melodic track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BID.png)
 
@@ -90,7 +94,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic chord.
 
-La grille de four > The oven rack, a granular time-stretcher with random time dispersion:
+### La grille de four > The oven rack, a granular time-stretcher with random time dispersion:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/GRI.png)
 
@@ -100,7 +104,7 @@ The white reset button to erase its movement (and its sequences at the same time
 The on / off button as usual.
 And the programming button which allows you to change the type of stretch and effects
 
-La baignoire > The bathtub, self-tuned melodic bass track-pad:
+### La baignoire > The bathtub, self-tuned melodic bass track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BAI.png)
 
@@ -110,7 +114,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune in to the preprogrammed bass note.
 
-La règle > The rule, self-tuned melodic soloist track-pad:
+### La règle > The rule, self-tuned melodic soloist track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/REG.png)
 
@@ -120,7 +124,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic range.
 
-L'aspirateur > The vacuum cleaner, self-tuned melodic track-pad:
+### L'aspirateur > The vacuum cleaner, self-tuned melodic track-pad:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ASP.png)
 
@@ -130,7 +134,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic chord
 
-Les verres > Glasses, Track-pad of self-tuned melodic soloist:
+### Les verres > Glasses, Track-pad of self-tuned melodic soloist:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/VER.png)
 
@@ -140,7 +144,7 @@ The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
 And the precision button which allows you to tune to the preprogrammed harmonic range.
 
-Le mixeur > The mixer, granular time-stretcher with random time dispersion:
+### Le mixeur > The mixer, granular time-stretcher with random time dispersion:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIX.png)
 
@@ -150,23 +154,31 @@ The white reset button to erase its movement (and its sequences at the same time
 The on / off button as usual.
 And the programming button which allows you to change the type of stretch and effects.
 
-
+## Parameters:
 
 From the game page (logo note), you can access the configuration page (gear logo), on which you can:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Page-Parametre.png)
 
+## Modes:
+
 Choose your character, the voice that will guide you for the recordings etc ... And you can also create or edit one if you have unlocked it correctly.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EditMode.png)
+
+## Sets:
 
 Load or save a set of prerecorded sounds, you can also edit a set if you have successfully unlocked.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ChargerSet.png)
 
+## Lock/Unlock:
+
 To unlock, you have to press the small padlock at the top right and slide on the left over the entire length. When you have done that, you can see that the padlock is open.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Cadena.png)
+
+## Sequences:
 
 Load sequences of pre-written tablatures and tempos by choosing a song and being guided in rotten English.
 when we have loaded a song, we choose its share, and we press play to start the song.
@@ -174,9 +186,13 @@ when we have loaded a song, we choose its share, and we press play to start the 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ChargerSong.png)
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/PartsPlay.png)
 
+## ?:
+
 If we press on the question mark, we can see if other androids or computers are connected
 
 By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and notes of the scale, you must press the BASS, CHORD, or RANGE buttons simultaneously, and on the virtual keyboard.
+
+## Edit scores and bpm:
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Edit.png)
 
