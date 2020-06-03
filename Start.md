@@ -4,7 +4,7 @@ to mute (cut), and unmute (open) the slices (sounds), just press the beans brief
 To play an instrument, you have to press the small logos on the bottom bar, there are 10.
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BarreInstruments.png)
 On each instrument, there is an interface to record the sound which provides the sound material to the instrument:
-https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrementInstruments.png
+![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrementInstruments.png)
 With the meter you can see the microphone level, you can adjust the automatic triggering threshold for recording with the little green needle.
 The record button lets you listen to the sound loaded into the instrument.
 The rec button starts recording in 2 stages:
