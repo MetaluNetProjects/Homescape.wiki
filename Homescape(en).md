@@ -5,7 +5,7 @@ I (Al1) work for ["le lieu multiple"](https://lieumultiple.org/) (the multiple p
 
 It must be said that our activities stopped abruptly with this filth of covid, and we refocused our activities on audio creation and the creation of a webradio based on podcasts, and it is also for this purpose that this App is in creation, because ultimately it will allow you to record your own creations and upload them to our server, so that everyone can listen to them again. You can also record your own 10 recorded sounds sets, and load other-one.
 
-you can play several at the same time, because you synchronize together on wifi with abl_link ~ it also synchronizes well with [ninjajamm](https://play.google.com/store/apps/details?id=net.ninjatune.ninjaJamm&hl=fr) ,[Beatonal](https://play.google.com/store/apps/details?id=nl.drievier.beatonal&hl=fr) , [G-Stomper Rhythm](https://play.google.com/store/apps/details?id=com.planeth.rhythm&hl=fr), [SNAP](https://play.google.com/store/apps/details?id=com.reactable.densitydrums&hl=fr) (all android or ios), with live ableton, or a pd patch who is doing well ...
+you can play several at the same time, because you synchronize together on wifi with abl_link ~ it also synchronizes well with [ninjajamm](https://play.google.com/store/apps/details?id=net.ninjatune.ninjaJamm&hl=fr) ,[Beatonal](https://play.google.com/store/apps/details?id=nl.drievier.beatonal&hl=fr) , [G-Stomper Rhythm](https://play.google.com/store/apps/details?id=com.planeth.rhythm&hl=fr), [SNAP](https://play.google.com/store/apps/details?id=com.reactable.densitydrums&hl=fr) (all android or ios), with live ableton, or a with a doing well pd patch...
 
 
 
