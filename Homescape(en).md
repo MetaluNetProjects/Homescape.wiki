@@ -199,7 +199,12 @@ By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes,
 
 The AUDIO ON button triggers the metronome.
 
+## Record a mixtape:
 
 By pressing the mixtape cassette, you can select a mixtape and press OK to listen to it
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Mixtape.png)
+
+And we can create a new one by pressing +
+ 
+![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrerMixtape.png)
