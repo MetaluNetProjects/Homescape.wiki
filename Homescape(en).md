@@ -10,7 +10,7 @@ But it can also make electro, We can play several at the same time, because they
 
 
 # Installation:
-For an android device, you have to install the apk which is on the github, and the best thing is that after having cloned the whole project on your hard drive, you can launch the syncPatchesToDevice.sh script which will update the apk of the github (which is rather old) to have the last version, to do this you will have to install ADB to chat your Android, then configure your android as a developer, and activate the debugging usb, after you plug it into your computer, launch the script in console, accept permissions etc, and presto ... you will have a brand new Homescape!
+For an android device, you have to install the [apk](https://github.com/MetaluNetProjects/Homescape/releases/download/1.0-test1/Homescape-release.apk) which is on the github, and the best thing is that after having cloned the whole project on your hard drive, you can launch the syncPatchesToDevice.sh script which will update the apk of the github (which is rather old) to have the last version, to do this you will have to install ADB to chat your Android, then configure your android as a developer, and activate the debugging usb, after you plug it into your computer, launch the script in console, accept permissions etc, and presto ... you will have a brand new Homescape!
 
 For the hacker, or to watch how it works inside, or use it with the mouse with your good sound card and your good microphone to make crazy sounds, or even if you want to help us improve the model, the best is to launch it with pure data (a recent PD is better).
 
