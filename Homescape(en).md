@@ -208,3 +208,14 @@ By pressing the mixtape cassette, you can select a mixtape and press OK to liste
 And we can create a new one by pressing +
  
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrerMixtape.png)
+
+When we are recording, the mixtape flashes red, it records for 3 minutes, or we can stop recording with a fade-out of 5 sec, if we press mixtape again, in this case we see mixtape flashing red faster
+
+![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrementMixtape.png)
+
+At the end of the recording, you hear a message confirming the saving, and it appears in the list of mixtapes, if not, press ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Refresh.png) to refresh the list.
+
+To recover the audio files of your mixtapes:
+You will have to go with a file explorer to:
+/Android/data/net.Metalu.Homescape/files/pd/data/mixtape/VotreMixtape,
+and recover the mixtape.wav file located in the folder, which you will then have to transform into mp3 (there is a plethora of app on the store to do this), to be able to send it by email to whoever you want, but particularly to me, to my address: al1@metalu.net, and I would listen to them with relish, and I will send them on EMF radio, the radio podcast of the Espace Mendes France. It is on it is not simple, but it is not either insurmountable, thereafter, we should do something simpler ... But hey.
