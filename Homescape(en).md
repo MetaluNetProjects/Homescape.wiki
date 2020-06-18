@@ -16,15 +16,15 @@ For the hacker, or to watch how it works inside, or use it with the mouse with y
 
 From pd you have to open: 0EditMaster.pd but for it to work, you have to go to Help / installer_des_objets_supplémentaires, type the name of the missing libraries, and install them one by one (you obviously have to have a network ...)
 
-you must therefore install the following libraries: zexy, creb, moonlib, iemlib, cyclone, maxlib, abl_link ~, and pof. (we see those in the "declare" in 0EditMaster.pd)
+you must therefore install the following libraries: zexy, creb, moonlib, iemlib, cyclone, maxlib, abl_link ~, and pof. (you see those in the "declare" in 0EditMaster.pd)
 
-And normally, when we relaunch all the contraption, you should hear my sweet voice say to you: "Welcome to Homescape" (in french!)! If there are lots of errors on the console like couldn't create "something", it means that a library is missing ...
+And normally, when you relaunch all the contraption, you should hear my sweet voice say to you: "Welcome to Homescape" (in french!)! If there are lots of errors on the console like couldn't create "something", it means that a library is missing ...
 
 It would be really cool if one of you managed to install it, we would love to have feedback! and then it's a pretty funny app, which you can even play with children, or old people!
 
 
 # Start:
-At start, we arrive on the musical game page, it's a mixing console (with bean faders)
+At start, you arrive on the musical game page, it's a mixing console (with bean faders)
 to mute (cut), and unmute (open) the slices (sounds), just press the beans briefly and without moving, when you move and leave it pressed at the same time, it goes up and it lowers the volume fader of the sound.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Page-Jeu.png)
@@ -44,8 +44,8 @@ On each instrument, there is an interface to record the sound which provides the
 With the meter you can see the microphone level, you can adjust the automatic triggering threshold for recording with the little green needle.
 The record button lets you listen to the sound loaded into the instrument.
 The rec button starts recording in 2 stages:
-In 1st we hear the voice of the character that we have chosen (for now, it is only me) and who asks you to make sound with a specific object, and in a particular way.
-In second we see the rec button flashing, which means that the recording will start as soon as the threshold (set with the small green needle) is crossed.
+In 1st you hear the voice of the character that you have chosen (for now, it is only me) and who asks you to make sound with a specific object, and in a particular way.
+In second you see the rec button flashing, which means that the recording will start as soon as the threshold (set with the small green needle) is crossed.
 After 1 second is silent, the recording stops by itself and you can listen to it by pressing play.
 
 # Instruments:
@@ -65,7 +65,7 @@ The Start / Pause button to mute or unmute, like the bean.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/PLA.png)
 
-We press and stay pressed on each type of cutlery to supply different rhythmic events with the delay alternate loop which repeats the events in place, then in reverse alternately.
+you press and stay pressed on each type of cutlery to supply different rhythmic events with the delay alternate loop which repeats the events in place, then in reverse alternately.
 The spoons, very slow and serious.
 The forks, slow and medium.
 The knives, fast and sharp.
@@ -78,12 +78,12 @@ the white reset button to erase and start a new loop.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIC.png)
 
-With the watt button of this microwave, we change the type of sequence, we play on the effects etc ...
-The min button changes the frequency of a large distortion in band-pass.
-The ttaw button changes the pitch of the fragments.
-The nim button changes the attack of the fragments.
-the speed button with 5 LEDs multiplies the speed.
-And the on / off button.
+With the "watt" button of this microwave, you change the type of sequence, you play on the effects etc ...
+The "min" button changes the frequency of a large distortion in band-pass.
+The "ttaw" button changes the pitch of the fragments.
+The "nim" button changes the attack of the fragments.
+the "speed" button with 5 LEDs multiplies the speed.
+And the "on/off" button.
 
 ### Le bidon >  The canister, self-tuned melodic track-pad:
 
@@ -99,7 +99,7 @@ And the precision button which allows you to tune to the preprogrammed harmonic 
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/GRI.png)
 
-When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a small wooden spoon under your finger, and we will play by drawing the course of the recorded sound, up / down = dispersion of the granules of sound, and right / left = temporal position of the recorded sound.
+When you press, leave it pressed (or clicked with your mouse if you are on a computer), slide from top to bottom and from right to left, you see a small wooden spoon under your finger, and you will play by drawing the course of the recorded sound, up / down = dispersion of the granules of sound, and right / left = temporal position of the recorded sound.
 The movements are recorded and can rotate in a loop if you start, allowing you to easily create small sequences.
 The white reset button to erase its movement (and its sequences at the same time).
 The on / off button as usual.
@@ -109,7 +109,7 @@ And the programming button which allows you to change the type of stretch and ef
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/BAI.png)
 
-When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you can see a little puppy outlet under your finger, and we will create by drawing a melody, top / bottom = pitch of the note, and right / left = speed of the notes.
+When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you can see a little puppy outlet under your finger, and you will create by drawing a melody, top / bottom = pitch of the note, and right / left = speed of the notes.
 The movements are recorded and can turn in a loop if you start, allowing you to easily create small melodies.
 The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
@@ -129,7 +129,7 @@ And the precision button which allows you to tune to the preprogrammed harmonic 
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ASP.png)
 
-When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a vacuum cleaner under your finger, and we will create by drawing a melody, up / down = pitch of the note, and right / left = speed of the notes.
+When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a vacuum cleaner under your finger, and you will create by drawing a melody, up / down = pitch of the note, and right / left = speed of the notes.
 The movements are recorded and can turn in a loop if you start, allowing you to easily create small melodies.
 The white reset button to erase its movement (and its melody at the same time).
 The on / off button as usual.
@@ -149,7 +149,7 @@ And the precision button which allows you to tune to the preprogrammed harmonic 
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/MIX.png)
 
-When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a small wooden spoon under your finger, and we will play by drawing the course of the recorded sound, up / down = dispersion of the granules of sound, and right / left = temporal position of the recorded sound.
+When you press, leave it pressed (or clicked with your mouse if you are on a computer) and slide from top to bottom and from right to left, you see a small wooden spoon under your finger, and you will play by drawing the course of the recorded sound, up / down = dispersion of the granules of sound, and right / left = temporal position of the recorded sound.
 The movements are recorded and can rotate in a loop if you start, allowing you to easily create small sequences.
 The white reset button to erase its movement (and its sequences at the same time).
 The on / off button as usual.
@@ -181,19 +181,19 @@ To unlock, you have to press the small padlock at the top right and slide on the
 
 ## Sequences:
 
-Load sequences of pre-written tablatures and tempos by choosing a song and being guided in rotten English.
-when we have loaded a song, we choose its share, and we press play to start the song.
+Load sequences of pre-written tablatures and tempos by choosing a song and being guided in rotten frenchy English.
+when you have loaded a song, you choose its part, and you press play to start the song.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/ChargerSong.png)
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/PartsPlay.png)
 
 ## ?:
 
-If we press on the question mark, we can see if other androids or computers are connected
+If you press on the question mark "?", you will see if other androids or computers are connected
 
 ## Edit scores and bpm:
 
-By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and notes of the scale, you must press the BASS, CHORD, or RANGE buttons simultaneously, and on the virtual keyboard.
+By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and scale notes, you must press the BASS, CHORD buttons, simultaneously with the virtual keyboard.
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Edit.png)
 
@@ -205,17 +205,17 @@ By pressing the mixtape cassette, you can select a mixtape and press OK to liste
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Mixtape.png)
 
-And we can create a new one by pressing +
+And you can create a new one by pressing "+"
  
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrerMixtape.png)
 
-When we are recording, the mixtape flashes red, it records for 3 minutes, or we can stop recording with a fade-out of 5 sec, if we press mixtape again, in this case we see mixtape flashing red faster
+When you are recording, the mixtape flashes red, it records for 3 minutes, or you can stop recording with a fade-out of 5 sec, if you press mixtape again, in this case you see mixtape flashing red faster
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/EnregistrementMixtape.png)
 
-At the end of the recording, you hear a message confirming the saving, and it appears in the list of mixtapes, if not, press ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Refresh.png) to refresh the list.
+At the recording end, you will hear a message confirming the saving, and it will appears in the mixtape list, if not, press ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Refresh.png) to refresh the list.
 
-To recover the audio files of your mixtapes:
+To recover the mixtapes audio files:
 You will have to go with a file explorer to:
-/Android/data/net.Metalu.Homescape/files/pd/data/mixtape/VotreMixtape,
-and recover the mixtape.wav file located in the folder, which you will then have to transform into mp3 (there is a plethora of app on the store to do this), to be able to send it by email to whoever you want, but particularly to me, to my address: al1@metalu.net, and I would listen to them with relish, and I will send them on EMF radio, the radio podcast of the Espace Mendes France. It is on it is not simple, but it is not either insurmountable, thereafter, we should do something simpler ... But hey.
+/Android/data/net.Metalu.Homescape/files/pd/data/mixtape/YourMixtape,
+and recover the mixtape.wav file located in the folder, which you will then have to transform into mp3 (there is a plethora of app on the store to do this), to be able to send it by email to whoever you want, but particularly to me, to my address: al1@metalu.net, I would listen to them with relish, and I will send those on EMF radio, the Espace Mendes France podcast radio. It is on it is not simple, but it is not either insurmountable, thereafter, we should do something simpler ... But hey.
