@@ -193,7 +193,7 @@ If you press on the question mark "?", you will see if other androids or compute
 
 ## Edit scores and bpm:
 
-By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and scale notes, you must press the BASS, CHORD buttons, simultaneously with the virtual keyboard.You can also adjust the latency of the synchronization to more precisely match the tempo with "lat"
+By pressing EDIT you can adjust the tempo, to adjust the bass note, chord notes, and scale notes, you must press the BASS, CHORD buttons, simultaneously with the virtual keyboard.You can also adjust the latency of the synchronization to more precisely match the tempo in ms with "lat."
 
 ![](https://github.com/MetaluNetProjects/Homescape/blob/master/WikiCollec/Edit.png)
 
